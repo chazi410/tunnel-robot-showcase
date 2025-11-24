@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tunnel-robot-showcase/static/css/main.36bb49d5.css",
+    "main.js": "/tunnel-robot-showcase/static/js/main.2bffb309.js",
+    "index.html": "/tunnel-robot-showcase/index.html",
+    "main.36bb49d5.css.map": "/tunnel-robot-showcase/static/css/main.36bb49d5.css.map",
+    "main.2bffb309.js.map": "/tunnel-robot-showcase/static/js/main.2bffb309.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.36bb49d5.css",
+    "static/js/main.2bffb309.js"
+  ]
+}
